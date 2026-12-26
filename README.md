@@ -127,7 +127,7 @@ The main research document in this repository is:
 
 Paper.pdf – The final research project report/article. It presents the research background, objectives, data, methodology, statistical analysis, findings, discussion, conclusion and references.
 
-The repository is intended to provide an organised record of the research and its principal findings. Additional analytical files or supporting materials should only be included where they are available and appropriate for sharing.
+The repository is intended to provide an organised record of the research and its principal findings. Additional analytical files or supporting materials like Codebook and Python Codes used in running and analysing my data are included in this repository.
 
 ## 9. Data and Acknowledgement
 
