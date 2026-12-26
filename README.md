@@ -1,15 +1,15 @@
-"Youth Internal Migration and Household Livelihood Sources in The Gambia
+# Youth Internal Migration and Household Livelihood Sources in The Gambia
 
-Examining the Association of Household-Reported Support from People Living Abroad Using the 2025 Gambia Labour Force Survey"
+## Examining the Association of Household-Reported Support from People Living Abroad Using the 2025 Gambia Labour Force Survey
 
-Author: Alhagie Kassama
-Institution: National Research University Higher School of Economics (HSE)
-Faculty: Faculty of Social Sciences
-Programme: MSc in Population and Development
-Field of Study: Public Administration
-Research Project: Mentor's Seminar
+## Author: Alhagie Kassama
+## Institution: National Research University Higher School of Economics (HSE)
+## Faculty: Faculty of Social Sciences
+## Programme: MSc in Population and Development
+## Field of Study: Public Administration
+## Research Project: Mentor's Seminar
 
-1. About the Research
+## 1. About the Research
 
 Migration is an important part of social and economic life in The Gambia. Young people move between communities and local government areas for different reasons, including employment, education, family circumstances and better livelihood opportunities. These movements can influence not only the lives of young migrants but also the economic activities and livelihood arrangements of the households to which they belong.
 
@@ -19,11 +19,11 @@ The study uses data from the 2025 Gambia Labour Force Survey (GLFS) conducted by
 
 The research is motivated by an important question: do households in which young people have moved between local government areas differ in their livelihood arrangements and reported support from abroad compared with households in which young people have not moved?
 
-2. Research Aim and Objectives
+## 2. Research Aim and Objectives
 
 The main aim is to examine the association between youth internal migration and household livelihood sources in The Gambia, with particular emphasis on household-reported support from people living abroad.
 
-The specific objectives are to:
+## The specific objectives are to:
 
 Examine the internal migration patterns of young people aged 15–35.
 
@@ -35,7 +35,7 @@ Assess whether the relationship between inter-local-government-area migration an
 
 Consider what the findings suggest about the relationship between youth mobility and household livelihood arrangements in The Gambia.
 
-3. Data Source and Study Population
+## 3. Data Source and Study Population
 
 The analysis is based on the 2025 Gambia Labour Force Survey microdata provided by the Gambia Bureau of Statistics.
 
@@ -55,7 +55,7 @@ People who arrived from abroad.
 
 This distinction is important because different types of mobility may have different relationships with household livelihood arrangements.
 
-4. Research Methodology
+## 4. Research Methodology
 
 The study uses a quantitative approach based on secondary survey data.
 
@@ -69,7 +69,7 @@ Several sensitivity checks are included to assess whether the main findings rema
 
 Importantly, the study examines statistical associations. Its design does not establish that internal migration directly causes households to receive support from abroad.
 
-5. Main Findings
+## 5. Main Findings
 
 The descriptive results show differences in household-reported support from abroad across migration categories.
 
@@ -97,7 +97,7 @@ The study also identifies differences in other livelihood sources. For example, 
 
 Taken together, the findings highlight the varied livelihood circumstances surrounding youth mobility in The Gambia.
 
-6. Interpretation and Contribution
+## 6. Interpretation and Contribution
 
 The research contributes to discussions about youth migration, household livelihoods and the role of transnational support in The Gambia.
 
@@ -107,7 +107,7 @@ The findings also draw attention to the importance of distinguishing between rec
 
 By using nationally collected labour force survey data, the study provides empirical evidence that can inform further research and discussions on youth mobility and household welfare.
 
-7. Limitations of the Study
+## 7. Limitations of the Study
 
 The findings should be interpreted in light of several limitations.
 
@@ -121,7 +121,7 @@ Finally, the analysis is restricted to the information and variables available i
 
 These limitations do not remove the value of the research, but they are important when interpreting its results and considering possible policy implications.
 
-8. Repository Contents
+## 8. Repository Contents
 
 The main research document in this repository is:
 
@@ -129,7 +129,7 @@ Paper.pdf – The final research project report/article. It presents the researc
 
 The repository is intended to provide an organised record of the research and its principal findings. Additional analytical files or supporting materials should only be included where they are available and appropriate for sharing.
 
-9. Data and Acknowledgement
+## 9. Data and Acknowledgement
 
 The study uses the 2025 Gambia Labour Force Survey produced by the Gambia Bureau of Statistics.
 
@@ -137,7 +137,7 @@ Acknowledgement is extended to the Gambia Bureau of Statistics for the survey da
 
 The analysis and interpretations presented in the paper are the responsibility of the author.
 
-10. Conclusion
+## 10. Conclusion
 
 Understanding youth migration requires looking beyond the movement of individuals from one place to another. It also requires attention to household economic circumstances, employment opportunities and the different sources of support on which families depend.
 
@@ -145,6 +145,5 @@ This research offers an examination of these connections in The Gambia using evi
 
 Ultimately, the study aims to contribute to a more informed understanding of youth mobility and household livelihoods, while encouraging further research into the economic and social circumstances shaping the lives of young people and their families in The Gambia.
 
-Author: Alhagie Kassama
-National Research University Higher School of Economics (HSE)
-MSc in Population and Development | Faculty of Social Sciences
+
+
