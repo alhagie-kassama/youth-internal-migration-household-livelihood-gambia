@@ -1,6 +1,6 @@
-Youth Internal Migration and Household Livelihood Sources in The Gambia
+"Youth Internal Migration and Household Livelihood Sources in The Gambia
 
-Examining the Association of Household-Reported Support from People Living Abroad Using the 2025 Gambia Labour Force Survey
+Examining the Association of Household-Reported Support from People Living Abroad Using the 2025 Gambia Labour Force Survey"
 
 Author: Alhagie Kassama
 Institution: National Research University Higher School of Economics (HSE)
